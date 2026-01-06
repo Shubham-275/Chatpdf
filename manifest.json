@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Chat Exporter Pro",
+  "version": "6.1.4",
+  "description": "Saves a high-fidelity PDF of a ChatGPT conversation.",
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["jspdf.umd.min.js", "html2canvas.min.js", "content.js"]
+    }
+  ]
+}
